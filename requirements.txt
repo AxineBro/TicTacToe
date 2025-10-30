@@ -1,0 +1,14 @@
+astor==0.8.1
+flake8==7.3.0
+flake8-isort==6.1.2
+flake8-quotes==3.4.0
+flake8-variables-names==0.0.6
+flake8_simplify==0.22.0
+isort==6.1.0
+mccabe==0.7.0
+pep8-naming==0.15.1
+pycodestyle==2.14.0
+pyflakes==3.4.0
+pygame==2.5.2
+ruff==0.14.2
+setuptools==80.9.0
